@@ -32,11 +32,7 @@ I added a **1.4 mm ring** around each wheel core. In the slicer, I set just that
 
 The forks are designed to get under the other bot and lift it slightly so the drum can get a better bite.
 
-## 5. Side Armor and Electronics Guard
-
-I added a guard between the drum and the electronics. The side armor bolts onto the chassis, and I added a few cutouts and fillets mostly because I liked how they looked.
-
-## 6. VILKAS Radio System
+## 5. VILKAS Radio System
 
 I originally designed the bot around a Malenki Nano, then switched to **VILKAS TX/RX**. It fits in the same space, costs less and gives me more options for customizing the controls.
 
@@ -66,9 +62,7 @@ The battery link is for a three-pack. I only need one battery for the bot.
 
 # Assembly
 
-> **Note**
->
-> I've finished the CAD and final renders. This is the planned assembly order. I still need to check the fit and weigh the finished bot.
+
 
 ## Step 1 – Make the Wheels
 
